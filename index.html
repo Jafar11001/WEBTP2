@@ -1,0 +1,313 @@
+<!DOCTYPE html> 
+    <html lang="fr"> 
+        <head>
+            <meta charset="UTF-8"> 
+             <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+            <title>Quiz</title>
+    <style>
+        
+        *{
+            color: #414141;
+        }
+
+    
+        body{
+
+            background-color: #cfcece;
+        }
+        .wraper {
+            max-width: 720px;  
+            margin: 0 auto; 
+            background-color:white;
+            padding: 25px 25px 30px 25px; 
+            border: 0.1px solid #f5f5f5;
+            border-radius:25px;
+           
+        }
+    
+        h1{
+            padding-bottom:10px;
+            border-bottom:3px solid green;
+            margin-top:0; 
+            text-align: center;
+        }
+    
+        .intro{
+            border-radius:25px;
+            margin-bottom:25px;
+            margin-left:20% ;
+            margin-right: 20%;
+            background-color: lightgreen;
+            text-align: center;
+        }
+    
+        section{
+            background-color: #f5f5f5;
+            margin-bottom:20px;
+            border-radius:25px;
+            padding:18px 20px;
+           
+        }
+    
+       
+        .sectTitre{
+            display:block;
+            margin-bottom:10px;
+            font-weight:bold;
+            color:green;
+           
+        }
+    
+        .form{
+            margin-bottom:15px;
+        }
+    
+        label{
+            margin-bottom:5px;
+            font-weight:bold;
+        
+        
+        }
+    
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        select,
+        textarea{
+            width:100%;
+            border-radius:5px;
+            box-sizing:border-box;
+            padding:8px;
+            border:1px solid black;
+          background-color: white;
+            
+        }
+    
+        
+        input[type="email"]:invalid{
+            border-color:red;
+            background-color: rgb(255, 186, 186)
+         
+        }
+    
+        input[type="email"]:valid{
+            border-color:green;
+            background:white;
+        }
+    
+        .rd-gp,
+        .ch-gp{
+            
+            padding:10px;
+            border-radius:5px;
+        }
+    
+        .rd-it,
+        .ch-it{
+            margin:10px 0;
+        }
+    
+        .rd-it label,
+        .ch-it label{
+            margin-left:6px;
+        }
+    
+        optgroup{
+            font-weight:bold;
+            color:green;
+        }
+    
+        button{
+            background:green;
+            color:white;
+            padding:12px 20px;
+            border-radius:5px;
+            width:100%;
+            border-radius: 25px;
+        }
+    
+        button:hover{
+            background:rgb(2, 170, 2);
+        }
+    
+    
+        hr{
+            border:1px solid green;
+            margin:20px 0;
+        }
+    
+   
+        .txtcenter{
+            text-align:center;
+        }
+    </style>
+    
+    </head> 
+    <body> 
+    <div class="wraper"> <h1>Quiz HTML & CSS</h1>
+    <div class="intro">
+        <strong>Bienvenue au quiz !</strong>
+        <p>Testez vos connaissances sur HTML et CSS.</p>
+     
+    </div>
+    
+    <form>
+        
+        
+        <section>
+            <span class="sectTitre">Identité de l'étudiant</span>
+    
+            <div class="form">
+                <label>Prénom </label>
+                <input type="text" name="prenom" placeholder="Entrez votre prénom" required>
+            </div>
+    
+            <div class="form">
+                <label>Nom </label>
+                <input type="text" name="nom" placeholder="Entrez votre nom" required>
+            </div>
+    
+            <div class="form">
+                <label>Email </label>
+                <input type="email" name="email" placeholder="exemple@courriel.com" required>
+            </div>
+        </section>
+    
+       
+        <section>
+            <span class="sectTitre">Date du quiz</span>
+    
+            <div class="form">
+                <label>Choisissez la date d'aujourd'hui </label>
+                <input type="date" name="quiz_date" required>
+            </div>
+        </section>
+    
+        
+        <section>
+            <span class="sectTitre">Question 1</span>
+    
+            <div class="form">
+                <label>Quelle balise HTML permet de créer un lien ? </label>
+    
+                <div class="rd-gp">
+                    <div class="rd-it">
+                        <input type="radio" id="q1_a" name="q1_lien" required>
+                        <label for="q1_a">&lt;a&gt;</label>
+                    </div>
+    
+                    <div class="rd-it">
+                        <input type="radio" id="q1_b" name="q1_lien">
+                        <label for="q1_b">&lt;link&gt;</label>
+                    </div>
+    
+                    <div class="rd-it">
+                        <input type="radio" id="q1_c" name="q1_lien">
+                        <label for="q1_c">&lt;href&gt;</label>
+                    </div>
+    
+                    <div class="rd-it">
+                        <input type="radio" id="q1_d" name="q1_lien">
+                        <label for="q1_d">&lt;url&gt;</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    
+        <section>
+            <span class="sectTitre">Question 2</span>
+    
+            <div class="form">
+                <label>Quels sont des langages de programmation web ? </label>
+    
+                <div class="ch-gp">
+                
+    
+                    <div class="ch-it">
+                        <input type="checkbox" id="q2_1" name="langages" value="html" required>
+                        <label for="q2_1">HTML</label>
+                    </div>
+    
+                    <div class="ch-it">
+                        <input type="checkbox" id="q2_2" name="langages" value="css">
+                        <label for="q2_2">CSS</label>
+                    </div>
+    
+                    <div class="ch-it">
+                        <input type="checkbox" id="q2_3" name="langages" value="javascript">
+                        <label for="q2_3">JavaScript</label>
+                    </div>
+    
+                    <div class="ch-it">
+                        <input type="checkbox" id="q2_4" name="langages" value="python">
+                        <label for="q2_4">Python</label>
+                    </div>
+    
+                    <div class="ch-it">
+                        <input type="checkbox" id="q2_5" name="langages" value="php">
+                        <label for="q2_5">PHP</label>
+                    </div>
+                </div>
+    
+            </div>
+        </section>
+    
+      
+        <section>
+            <span class="sectTitre">Question 3</span>
+    
+            <div class="form">
+                <label>Choisissez une propriété CSS pour changer la couleur du texte </label>
+    
+                <select name="propriete_css" required>
+                    <option value="" disabled selected>-- Sélectionnez une option --</option>
+    
+                    <optgroup label="Propriétés de texte">
+                        <option value="color">color</option>
+                        <option value="font-size">font-size</option>
+                        <option value="text-align">text-align</option>
+                    </optgroup>
+    
+                    <optgroup label="Propriétés de fond">
+                        <option value="background">background</option>
+                        <option value="background-color">background-color</option>
+                    </optgroup>
+    
+                    <optgroup label="Propriétés de boîte">
+                        <option value="margin">margin</option>
+                        <option value="padding">padding</option>
+                        <option value="border">border</option>
+                    </optgroup>
+                </select>
+            </div>
+        </section>
+    
+       
+        <section>
+            <span class="sectTitre">Question 4</span>
+    
+            <div class="form">
+                <label>Écrivez le code HTML pour créer un paragraphe </label>
+    
+                <textarea name="code_html" placeholder="Exemple : &lt;p&gt;Bonjour&lt;/p&gt;" required></textarea>
+    
+                <div class="ptnt">
+                    Vous pouvez écrire du HTML ou du CSS sur plusieurs lignes.
+                </div>
+            </div>
+        </section>
+    
+        <button type="submit">Envoyer mes réponses</button>
+    
+        <hr>
+    
+        <div class="txtcenter ptnt">
+            Quiz HTML/CSS
+        </div>
+    
+    </form>
+    
+    </div>
+ </body>
+  </html>
